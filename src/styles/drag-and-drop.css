@@ -1,0 +1,31 @@
+.drag-preview {
+  background: var(--color-accent);
+  color: var(--color-white);
+  padding: 12px 18px;
+  box-shadow: 0 8px 25px var(--color-shadow);
+  border-radius: 5px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  max-width: 300px;
+  font-size: 12px;
+}
+.properties-toggle,
+.inspector-close {
+  display: none !important;
+}
+@media (max-width: 767px) {
+  .properties-toggle,
+  .inspector-close {
+    display: inline-flex !important;
+  }
+  .app.show-properties .canvas-scroll {
+    padding-right: 10px;
+  }
+  .app.show-properties .canvas-sheet {
+    min-width: 0;
+  }
+  .inspector-close {
+    margin-left: auto;
+  }
+}

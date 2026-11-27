@@ -1,0 +1,310 @@
+.new-canvas-link {
+  margin: 5px 13px 13px;
+  justify-content: flex-start;
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  font-size: 12px;
+}
+.blank-canvas-start {
+  display: flex;
+  width: 100%;
+  text-align: left;
+  padding: 23px;
+  gap: 20px;
+  white-space: normal;
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+  margin-bottom: 26px;
+}
+.blank-canvas-start > span:first-of-type {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+.blank-canvas-start strong {
+  font-size: 19px;
+  font-weight: 550;
+}
+.blank-canvas-start small {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+.blank-canvas-start > span:last-child {
+  font-size: 12px;
+}
+.optional-template-label {
+  margin: 0 0 15px;
+}
+.free-canvas-workspace {
+  width: 100%;
+  position: relative;
+  min-width: 0;
+  padding-bottom: 20px;
+}
+.free-tools {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  position: sticky;
+  top: 0;
+  z-index: 45;
+  background: var(--color-surface);
+  border: var(--rule);
+  padding: 8px;
+  min-height: 46px;
+  max-width: 100%;
+  width: max-content;
+  flex-wrap: wrap;
+  border-radius: 4px;
+  margin: 0 0 8px;
+}
+.free-tools button.icon-button.active {
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+.free-tool-separator {
+  height: 23px;
+  width: 1px;
+  background: var(--color-border);
+  margin: 0 7px;
+}
+.free-canvas-size {
+  font-size: 10px;
+  color: var(--color-muted);
+  margin: 0 8px;
+  font-variant-numeric: tabular-nums;
+}
+.free-canvas-hint {
+  font-size: 11px;
+  color: var(--color-muted);
+  margin: 11px 0 15px;
+  line-height: 1.6;
+}
+.free-artboard {
+  position: relative;
+  box-shadow: 0 2px 16px var(--color-shadow);
+  outline: 1px solid var(--color-border);
+  flex: none;
+}
+.free-artboard.drawing {
+  cursor: crosshair;
+  touch-action: none;
+}
+.free-artboard .react-flow {
+  --xy-node-border-default: none;
+  --xy-node-boxshadow-hover-default: none;
+  --xy-node-boxshadow-selected-default: none;
+  --xy-node-background-color-default: transparent;
+  --xy-handle-background-color-default: var(--color-accent);
+  --xy-handle-border-color-default: var(--color-surface);
+}
+.free-artboard.drawing .react-flow * {
+  cursor: crosshair !important;
+}
+.free-artboard .react-flow__node {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 0;
+  box-shadow: none !important;
+  cursor: move;
+}
+.free-artboard .react-flow__node:focus-visible {
+  outline: 2px solid var(--color-accent);
+}
+.free-node {
+  position: relative;
+}
+.free-node-content {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+.free-node .report-block {
+  height: 100%;
+  outline: none;
+  box-shadow: none;
+  border: 0;
+}
+.free-node .report-block:before,
+.free-node .block-grip {
+  display: none !important;
+}
+.free-node .text-block,
+.free-node .table-wrap,
+.free-node .pcr-block {
+  margin: 0 !important;
+}
+.free-node.is-selected:after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border: 1px solid var(--color-accent);
+  pointer-events: none;
+}
+.free-node .media-block {
+  width: 100% !important;
+  max-width: none !important;
+  height: 100%;
+  margin: 0 !important;
+  display: flex;
+  flex-direction: column;
+}
+.free-node .media-content {
+  height: auto !important;
+  flex: 1;
+  min-height: 30px;
+}
+.free-node .media-caption {
+  flex: none;
+}
+.free-node .media-title {
+  flex: none;
+}
+.free-node .media-placeholder {
+  height: 100%;
+  min-height: 0;
+}
+.free-node:not(.is-editing) .text-block {
+  user-select: none;
+}
+.free-node.is-editing .free-node-content {
+  cursor: text;
+}
+.free-node .react-flow__resize-control.handle {
+  width: 9px;
+  height: 9px;
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-accent);
+  border-radius: 1px;
+  z-index: 50;
+}
+.free-node .react-flow__resize-control.line {
+  border-color: var(--color-accent);
+  z-index: 49;
+}
+.free-node-label {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 6px);
+  height: 25px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: var(--rule);
+  border-radius: 3px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  white-space: nowrap;
+  padding: 2px 7px;
+  font: 10px var(--font-ui);
+  z-index: 51;
+  box-shadow: 0 1px 4px var(--color-shadow);
+}
+.free-node-label > span:first-child {
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.free-node-label > span:last-child {
+  color: var(--color-muted);
+}
+.free-node-label button {
+  min-height: 20px;
+  padding: 2px 5px;
+  font-size: 10px;
+  color: var(--color-accent);
+  border: 0;
+}
+.free-connect-handle {
+  width: 9px !important;
+  height: 9px !important;
+  background: var(--color-surface) !important;
+  border: 2px solid var(--color-accent) !important;
+  opacity: 0;
+  z-index: 55;
+}
+.free-node:hover .free-connect-handle,
+.free-node.is-selected .free-connect-handle {
+  opacity: 1;
+}
+.free-node.is-locked .free-connect-handle {
+  display: none;
+}
+.free-empty {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 350px;
+  max-height: 100%;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 14px;
+  text-align: center;
+  pointer-events: none;
+}
+.free-empty strong {
+  font-size: 21px;
+  font-weight: 400;
+}
+.free-empty p {
+  font-size: 12px;
+  line-height: 1.8;
+}
+.free-empty button {
+  pointer-events: auto;
+}
+.free-draft {
+  pointer-events: none;
+  z-index: 100;
+}
+.canvas-export-preview {
+  border: 0;
+  display: block;
+}
+.free-artboard .react-flow__edge.selected .react-flow__edge-path {
+  filter: drop-shadow(0 0 2px var(--color-accent));
+}
+@media (max-width: 767px) {
+  .blank-canvas-start {
+    padding: 16px;
+    gap: 12px;
+  }
+  .blank-canvas-start > span:last-child {
+    display: none;
+  }
+  .blank-canvas-start strong {
+    font-size: 17px;
+  }
+  .free-tools {
+    padding: 5px;
+    gap: 1px;
+  }
+  .free-tools button.icon-button {
+    width: 29px;
+    min-width: 29px;
+  }
+  .free-canvas-size {
+    display: none;
+  }
+  .free-empty {
+    padding: 15px;
+    height: 250px;
+  }
+  .free-empty strong {
+    font-size: 17px;
+  }
+  .free-empty p {
+    font-size: 11px;
+  }
+  .free-canvas-hint {
+    font-size: 10px;
+  }
+}

@@ -1,0 +1,65 @@
+/* Optional expression report template: same workbench, scientific content preview. */
+.template-choice {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.template-choice > .template-card {
+  width: 100%;
+  flex: 1;
+}
+.template-example {
+  margin-top: 8px;
+  font-size: 11px;
+  min-height: 36px;
+  color: var(--color-accent);
+  white-space: normal;
+  line-height: 1.5;
+  text-align: left;
+  justify-content: flex-start;
+}
+.expression-specimen {
+  width: 100%;
+  text-align: left;
+  padding: 13px 16px;
+  border-left: 2px solid var(--color-accent);
+  color: var(--color-text);
+}
+.expression-specimen > span {
+  font-size: 7px;
+  letter-spacing: 1px;
+  color: var(--color-muted);
+}
+.expression-specimen > b {
+  display: block;
+  font-size: 14px;
+  margin: 7px 0 8px;
+  font-weight: 500;
+}
+.expression-specimen-rule {
+  height: 1px;
+  background: var(--color-border);
+  margin-bottom: 10px;
+}
+.expression-specimen-columns {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 12px;
+}
+.expression-specimen-columns i {
+  display: block;
+  height: 2px;
+  background: var(--color-border);
+  margin-bottom: 5px;
+}
+.expression-specimen small {
+  font-size: 8px;
+  display: block;
+  color: var(--color-muted);
+  margin-top: 6px;
+}
+.specimen-nanobody-expression {
+  align-items: center;
+  min-height: 132px;
+  height: auto;
+}
